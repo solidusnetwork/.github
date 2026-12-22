@@ -26,7 +26,6 @@
 
 | Repository | Description |
 |---|---|
-| [**protocol**](https://github.com/solidusnetwork/protocol) | Original blockchain — HotStuff BFT consensus in Rust |
 | [**sdk**](https://github.com/solidusnetwork/sdk) | TypeScript SDK — [`@solidus-network/sdk`](https://www.npmjs.com/package/@solidus-network/sdk) (plus `types`, `auth`, `bbs`) |
 | [**did-solidus-spec**](https://github.com/solidusnetwork/did-solidus-spec) | The `did:solidus` DID Method Specification — [registered in the W3C DID Method Registry](https://github.com/w3c/did-extensions/blob/main/methods/solidus.json) |
 
